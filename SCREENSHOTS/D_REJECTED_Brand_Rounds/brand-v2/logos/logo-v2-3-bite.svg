@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" role="img" aria-label="Dentuno logo V2-3 — Bite (negative space)">
+  <!-- V2-3 · BITE · Idea: the tooth is the HOLE, not the drawing — a molar cut out of a
+       solid ink tile (negative space). Opposite of L1's clip-art tooth: bold, stampable,
+       glows on dark surfaces. Deliberate tweak: the cut-out sits 1px right / 1px low of
+       true centre (optical centring, hand-set). -->
+  <path fill="#101613" fill-rule="evenodd"
+    d="M28 8 H68 A20 20 0 0 1 88 28 V68 A20 20 0 0 1 68 88 H28 A20 20 0 0 1 8 68 V28 A20 20 0 0 1 28 8 Z
+       M49 32
+       C45.2 27.2 38.5 26.2 34.6 29.8
+       C30.8 33.3 30.2 38.2 31.1 43.8
+       C31.9 49.2 32.6 55 33.3 60.8
+       C33.9 66.4 35.6 70.6 38.4 70
+       C41.2 69.4 42.2 64.6 43.7 59.4
+       C45.1 54.6 46.7 52.7 49 52.7
+       C51.3 52.7 52.9 54.6 54.3 59.4
+       C55.8 64.6 56.8 69.4 59.6 70
+       C62.4 70.6 64.1 66.4 64.7 60.8
+       C65.4 55 66.1 49.2 66.9 43.8
+       C67.8 38.2 67.2 33.3 63.4 29.8
+       C59.5 26.2 52.8 27.2 49 32 Z"/>
+  <text x="104" y="62" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#101613">dentuno</text>
+</svg>

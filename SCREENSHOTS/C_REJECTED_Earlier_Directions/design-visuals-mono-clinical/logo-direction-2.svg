@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" role="img" aria-label="Dentuno logo direction L2 — Cusp Arc (demo name, founder pick pending)">
+  <!-- L2 · Cusp Arc · abstract mark · flat, single-color capable · demo naam -->
+  <path fill="#111111" fill-rule="evenodd" d="M14 14 L40 14 C62 14 78 29 78 48 C78 67 62 82 40 82 L14 82 Z M30 30 L30 66 L40 66 C53 66 62 58 62 48 C62 38 53 30 40 30 Z"/>
+  <circle cx="46" cy="48" r="6.5" fill="#0B6E79"/>
+  <text x="96" y="61" font-family="Inter, -apple-system, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-1" fill="#111111">dentuno</text>
+</svg>

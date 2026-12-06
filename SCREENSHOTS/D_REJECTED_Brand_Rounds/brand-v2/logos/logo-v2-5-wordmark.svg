@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" role="img" aria-label="Dentuno logo V2-5 — Custom Wordmark (crown-o)">
+  <!-- V2-5 · CUSTOM WORDMARK · Idea: the wordmark itself is the logo (Stripe/Linear
+       class), with ONE hand-built intervention — the final "o" is redrawn as a crown
+       ring whose top edge carries a subtle two-cusp profile. Reads as "o" first, crown
+       second. "dentun" measured in-browser (186px @ Archivo 900/52px/ls-2, x=8);
+       crown-o centred at x=210, scaled 0.72 to x-height, stroke matched to Archivo
+       stem. The crown-o alone becomes the app icon. -->
+  <text x="8" y="64" font-family="'Archivo', 'Inter', sans-serif" font-size="52" font-weight="900" letter-spacing="-2" fill="#111111">dentun</text>
+  <path id="crown-o" fill="none" stroke="#0B6E79" stroke-width="11.9" stroke-linecap="round" stroke-linejoin="round"
+    transform="translate(210 50.5) scale(0.72)"
+    d="M-13 -4 C-12 -10 -10 -15 -6.5 -16.2 C-3.5 -17.2 -1 -15.5 0 -12.8
+       C1 -15.5 3.5 -17.2 6.5 -16.2 C10 -15 12 -10 13 -4
+       C13.8 3 11 10.5 6 14 C2.5 16.2 -2.5 16.2 -6 14
+       C-11 10.5 -13.8 3 -13 -4 Z"/>
+</svg>

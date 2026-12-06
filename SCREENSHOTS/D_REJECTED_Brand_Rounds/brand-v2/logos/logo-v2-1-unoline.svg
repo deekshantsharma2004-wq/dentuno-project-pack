@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" role="img" aria-label="Dentuno logo V2-1 — Uno Line">
+  <!-- V2-1 · UNO LINE · Idea: "Uno" = one. The molar is drawn in ONE unbroken stroke —
+       one system for the whole clinic. Hand-constructed on a 96-grid; deliberate tweak:
+       left cusp sits 1.2px higher than the right (real molars are asymmetric; perfect
+       symmetry reads machine-made). Motion: the line draws itself (stroke-dashoffset). -->
+  <path fill="none" stroke="#0B6E79" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+    d="M48 27
+       C44.5 20 38.5 17.2 33.8 20.6
+       C28.8 23.6 26.2 29.4 26.7 36.2
+       C27.2 42.8 28.7 50.2 29.7 58
+       C30.5 65 31.2 71 34.6 74.4
+       C37.6 77.4 41 75.4 42.5 69.2
+       C44 63.2 45.6 60.6 48 60.6
+       C50.4 60.6 52 63.2 53.5 69.2
+       C55 75.4 58.4 77.4 61.4 74.4
+       C64.8 71 65.5 65 66.3 58
+       C67.3 50.2 68.8 42.8 69.3 36.2
+       C69.8 29.4 67.2 23.6 62.2 20.6
+       C57.5 18.4 51.5 20.5 48 27 Z"/>
+  <text x="104" y="62" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="40" font-weight="600" letter-spacing="-1" fill="#14201F">dentuno</text>
+</svg>
